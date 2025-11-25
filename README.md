@@ -68,6 +68,7 @@ There are libraries for:
   - USA : USANewYorkStockExchangeHoliday
 - S America
   - Brazil : BrazilPublicHoliday
+  - Chile : ChilePublicHoliday
 - Oceania
   - Australia : AustraliaPublicHoliday (set State property for regional holidays, see note below)
   - New Zealand : NewZealandPublicHoliday
